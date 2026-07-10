@@ -57,7 +57,7 @@
 ## Deployment
 
 - **Docker**: [dockerfile](../dockerfile) — `node:18.12.0-alpine`, `npm install` + `nest build`, runs `node dist/main.js`. `EXPOSE 3000` is vestigial (no HTTP server).
-- **CapRover**: [captain-definition](../captain-definition) points at the dockerfile.
+- **Coolify**: deploys from GitHub `main` on push (webhook), Nixpacks build (`npm start`) — config lives in the Coolify dashboard, not the repo.
 - **Runtime mode**: standalone application context — no port binding, cron only ([main.ts](../src/main.ts)).
 
 ## Scripts

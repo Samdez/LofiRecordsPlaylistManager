@@ -4,7 +4,7 @@
 
 **LofiRecordsPlaylistManager** is a NestJS 8 application that automatically reorganizes a main Spotify playlist every day at 3AM. It pulls tracks from six source playlists (two promotion playlists, a compilation playlist, favorites, releases, and a temporary playlist), applies category rules and per-artist point limits, then rewrites the main playlist.
 
-The app runs as a **standalone application context** (no HTTP server): `main.ts` calls `NestFactory.createApplicationContext(AppModule)` — the HTTP bootstrap is commented out. `AppController` routes exist in the code but are not reachable while running in this mode. Deployed via Docker/CapRover (see [configuration.md](configuration.md)).
+The app runs as a **standalone application context** (no HTTP server): `main.ts` calls `NestFactory.createApplicationContext(AppModule)` — the HTTP bootstrap is commented out. `AppController` routes exist in the code but are not reachable while running in this mode. Deployed via Docker/Coolify (see [configuration.md](configuration.md)).
 
 ## Module Map
 

@@ -9,7 +9,7 @@ Read these before diving into source — they cover the whole codebase:
 - [ref/architecture.md](ref/architecture.md) — module map, dependency graph, daily process flow
 - [ref/api/core.md](ref/api/core.md) — AppService, PlaylistService, AuthService, SpotifyAPIService method reference
 - [ref/api/utilities.md](ref/api/utilities.md) — GoogleSheets, User, Stats, env helper
-- [ref/configuration.md](ref/configuration.md) — all env vars, hardcoded values, Docker/CapRover deploy
+- [ref/configuration.md](ref/configuration.md) — all env vars, hardcoded values, Docker/Coolify deploy
 - [ref/patterns.md](ref/patterns.md) — conventions, refresh-and-retry pattern, gotchas
 
 ## Quick Facts
