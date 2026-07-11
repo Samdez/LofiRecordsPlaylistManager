@@ -10,7 +10,8 @@ const REQUIRED_CONFIG_KEYS = [
   'CLIENT_SECRET',
   'ACCESS_TOKEN',
   'REFRESH_TOKEN',
-  'SPOTIFY_USER_ID',
+  // SPOTIFY_USER_ID intentionally not required: only read by
+  // getUserPlaylists(), which the daily cron flow never calls
   'MAIN_PLAYLIST_ID',
   'PROMOTION_ONE_PLAYLIST_ID',
   'PROMOTION_TWO_PLAYLIST_ID',

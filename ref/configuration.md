@@ -19,7 +19,7 @@
 | `ACCESS_TOKEN` | SpotifyAPIService |
 | `REFRESH_TOKEN` | SpotifyAPIService |
 | `SPOTIFY_ACCESS_CODE` | AuthService (one-time OAuth code exchange) |
-| `SPOTIFY_USER_ID` | PlaylistService |
+| `SPOTIFY_USER_ID` | PlaylistService (`getUserPlaylists()` only — unused by the cron flow, optional at boot) |
 
 ### Playlist IDs
 | Variable | Role |
